@@ -1,5 +1,5 @@
-﻿baseURL = "https://radarrentable.github.io/blog/"
-languageCode = "es-mx"
+baseURL = "https://radarrentable.github.io/blog/"
+languageCode = "es"
 title = "Radar Rentable"
 theme = "PaperMod"
 
