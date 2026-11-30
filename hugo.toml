@@ -1,0 +1,21 @@
+﻿baseURL = "https://radarrentable.github.io/blog/"
+languageCode = "es-mx"
+title = "Radar Rentable"
+theme = "PaperMod"
+
+[params]
+  defaultTheme = "auto"
+  ShowReadingTime = true
+  ShowShareButtons = true
+  ShowPostNavLinks = true
+  ShowBreadCrumbs = true
+
+[params.homeInfoParams]
+  Title = "Radar Rentable"
+  Content = "Análisis reales de tarjetas, plataformas y herramientas para hacer rendir y generar dinero sin letras chiquitas."
+
+[[menu.main]]
+  identifier = "posts"
+  name = "Artículos"
+  url = "/posts/"
+  weight = 10
