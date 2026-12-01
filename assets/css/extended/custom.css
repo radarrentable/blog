@@ -1,28 +1,112 @@
+/* Fondo claro editorial suave */
+body {
+  background-color: #f8fafc !important;
+  color: #0f172a !important;
+}
+
+.dark body {
+  background-color: #0f172a !important;
+  color: #f8fafc !important;
+}
+
+/* Barra superior blanca limpia */
+.header {
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.dark .header {
+  background: #1e293b;
+  border-bottom: 1px solid #334155;
+}
+
+/* Banner de bienvenida (Hero) con degradado financiero */
+.home-info {
+  background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%) !important;
+  color: #ffffff !important;
+  padding: 36px 32px !important;
+  border-radius: 16px !important;
+  margin-bottom: 32px !important;
+  box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.15);
+}
+
+.home-info .entry-header h1 {
+  color: #ffffff !important;
+  font-size: 2rem !important;
+}
+
+.home-info .entry-content {
+  color: #cbd5e1 !important;
+  font-size: 1.05rem !important;
+}
+
+/* Cuadrícula de entradas tipo revista (2 columnas en escritorio) */
+.main {
+  max-width: 1040px !important;
+}
+
+.post-entry {
+  background: #ffffff !important;
+  border: 1px solid #e2e8f0 !important;
+  border-top: 4px solid #10b981 !important;
+  border-radius: 14px !important;
+  padding: 24px !important;
+  box-shadow: 0 4px 12px rgba(15, 23, 42, 0.04) !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease !important;
+}
+
+.dark .post-entry {
+  background: #1e293b !important;
+  border-color: #334155 !important;
+}
+
+.post-entry:hover {
+  transform: translateY(-4px) !important;
+  box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08) !important;
+}
+
+/* Recorte limpio de texto en las tarjetas (máximo 3 líneas) */
+.entry-content p {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  color: #475569 !important;
+}
+
+.dark .entry-content p {
+  color: #94a3b8 !important;
+}
+
+/* Contenedor de lectura del artículo tipo hoja editorial */
+.post-single {
+  background: #ffffff;
+  padding: 36px 40px;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.04);
+}
+
+.dark .post-single {
+  background: #1e293b;
+  border-color: #334155;
+}
+
 /* Botón llamativo para enlaces de referido */
 .post-content a[href*="tinyurl.com"] {
   display: inline-block;
   background: linear-gradient(135deg, #10b981 0%, #059669 100%);
   color: #ffffff !important;
   font-weight: 700;
-  padding: 12px 24px;
-  border-radius: 8px;
+  padding: 14px 28px;
+  border-radius: 10px;
   text-decoration: none !important;
   box-shadow: 0 4px 14px rgba(16, 185, 129, 0.35);
   transition: transform 0.2s ease, box-shadow 0.2s ease;
-  margin: 10px 0;
+  margin: 12px 0;
 }
 
 .post-content a[href*="tinyurl.com"]:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.5);
-}
-
-/* Borde izquierdo verde financiero en las tarjetas de la portada */
-.post-entry {
-  border-left: 4px solid #10b981 !important;
-  transition: transform 0.2s ease;
-}
-
-.post-entry:hover {
-  transform: translateX(4px);
+  box-shadow: 0 8px 22px rgba(16, 185, 129, 0.5);
 }

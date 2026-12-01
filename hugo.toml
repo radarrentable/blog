@@ -2,12 +2,15 @@ baseURL = "https://radarrentable.github.io/blog/"
 languageCode = "es"
 title = "Radar Rentable"
 theme = "PaperMod"
+summaryLength = 22
 
 [outputs]
   home = ["HTML", "RSS", "JSON"]
 
 [params]
-  defaultTheme = "auto"
+  defaultTheme = "light"
+  disableThemeToggle = false
+  disableAnchoredHeadings = true
   ShowReadingTime = true
   ShowShareButtons = true
   ShowPostNavLinks = true
@@ -17,8 +20,8 @@ theme = "PaperMod"
   TocOpen = false
 
 [params.homeInfoParams]
-  Title = "Radar Rentable 📈"
-  Content = "Análisis directos de tarjetas, plataformas y herramientas financieras para hacer rendir tu dinero sin letras chiquitas."
+  Title = "Radar Rentable"
+  Content = "Análisis reales de tarjetas, plataformas y herramientas financieras para hacer rendir tu dinero sin letras chiquitas."
 
 [[params.socialIcons]]
   name = "youtube"
