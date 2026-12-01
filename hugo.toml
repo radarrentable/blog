@@ -3,19 +3,41 @@ languageCode = "es"
 title = "Radar Rentable"
 theme = "PaperMod"
 
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
 [params]
   defaultTheme = "auto"
   ShowReadingTime = true
   ShowShareButtons = true
   ShowPostNavLinks = true
   ShowBreadCrumbs = true
+  ShowCodeCopyButtons = true
+  ShowToc = true
+  TocOpen = false
 
 [params.homeInfoParams]
-  Title = "Radar Rentable"
-  Content = "Análisis reales de tarjetas, plataformas y herramientas para hacer rendir y generar dinero sin letras chiquitas."
+  Title = "Radar Rentable 📈"
+  Content = "Análisis directos de tarjetas, plataformas y herramientas financieras para hacer rendir tu dinero sin letras chiquitas."
+
+[[params.socialIcons]]
+  name = "youtube"
+  url = "https://www.youtube.com/@elradarrentable"
 
 [[menu.main]]
   identifier = "posts"
   name = "Artículos"
   url = "/posts/"
   weight = 10
+
+[[menu.main]]
+  identifier = "tags"
+  name = "Temas"
+  url = "/tags/"
+  weight = 20
+
+[[menu.main]]
+  identifier = "search"
+  name = "Buscar"
+  url = "/search/"
+  weight = 30

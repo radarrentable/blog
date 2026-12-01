@@ -1,0 +1,28 @@
+/* Botón llamativo para enlaces de referido */
+.post-content a[href*="tinyurl.com"] {
+  display: inline-block;
+  background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+  color: #ffffff !important;
+  font-weight: 700;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none !important;
+  box-shadow: 0 4px 14px rgba(16, 185, 129, 0.35);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  margin: 10px 0;
+}
+
+.post-content a[href*="tinyurl.com"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(16, 185, 129, 0.5);
+}
+
+/* Borde izquierdo verde financiero en las tarjetas de la portada */
+.post-entry {
+  border-left: 4px solid #10b981 !important;
+  transition: transform 0.2s ease;
+}
+
+.post-entry:hover {
+  transform: translateX(4px);
+}
